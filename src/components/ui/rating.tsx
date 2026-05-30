@@ -71,6 +71,12 @@ export function Rating({
               starClassName,
             )}
             style={{ width: size + 4, height: size + 4 }}
+            aria-label={`Star ${starNumber}`}
+            aria-checked={isFilled}
+            aria-posinset={starNumber}
+            aria-setsize={max}
+            aria-readonly={readonly}
+            aria-current={isFilled ? "page" : undefined}
           >
             {isPartiallyFilled ? (
               <div className="relative" style={{ width: size, height: size }}>

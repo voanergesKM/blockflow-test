@@ -18,11 +18,20 @@ const Header = () => {
             size="icon"
             onClick={goBack}
             disabled={step === 1}
+            aria-label="Go back"
+            aria-disabled={step === 1}
           >
             <ChevronLeft className="size-8" />
           </Button>
 
-          <Progress value={progress} className="h-2" />
+          <Progress
+            value={progress}
+            className="h-2"
+            aria-label="Progress"
+            aria-valuenow={progress}
+            aria-valuemin={0}
+            aria-valuemax={100}
+          />
         </div>
       )}
     </header>
